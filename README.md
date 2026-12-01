@@ -1,14 +1,7 @@
-# 클러치 덱 시즌 알파 (빌드본)
+# 클러치 덱 알파 테스트
 
-알파 테스트용 정적 빌드 결과물만 있습니다. 소스 코드는 비공개입니다.
+[선수 커리어 시작 · 이어하기](https://justdo2ta.github.io/clutch-deck-alpha/career/#/career) · [시즌 플레이](https://justdo2ta.github.io/clutch-deck-alpha/) · [이전 손패 데모](https://justdo2ta.github.io/clutch-deck-alpha/demos/hand/)
 
-- 선수 · 구단은 모두 가상입니다(실제 도시 이름만 씁니다).
-- 진행 · 기록 · 설문은 기기 안에만 저장되고 어디로도 보내지 않습니다. 의견은 앱의 「테스트 기록 복사」로 직접 보내 주세요.
-- 글꼴: Black Han Sans, IBM Plex Sans KR, Oswald (SIL Open Font License 1.1, @fontsource 배포본)
-- 3D 무대: three.js (MIT License)
+타자, 투수, 투타겸업 중 한 역할로 선수를 키워요. 직접 플레이하는 타석마다 일반 스윙이나 직구를 3회 쓸 수 있고 덱 카드 4장을 받아요. 첫 공 전에는 공격과 수비에서 경기당 한 번씩 덱 카드만 다시 뽑을 수 있어요. 커리어에서 카드 보상을 받으면 최대 세 후보 중 하나를 골라 보관함에 넣어요.
 
-## 3+4 손패 데모
-
-[빠른 시즌 플레이하기](https://justdo2ta.github.io/clutch-deck-alpha/demos/hand/) · [사용한 라이브러리와 글꼴](demos/hand/THIRD-PARTY-NOTICES.txt)
-
-직접 플레이하는 타석마다 일반 스윙이나 직구를 3번 쓸 수 있고, 덱에서 카드 4장을 받아요. 홈의 **홈런·삼진 미리보기**에서 두 장면의 0.24초 멈춤과 화면 흔들림을 바로 볼 수 있어요.
+홈런 때는 공을 맞힌 순간, 직접 투구한 삼진 때는 공을 받은 순간에 화면이 잠깐 멈추고 흔들려요. 시즌 첫 화면의 **홈런·삼진 미리보기**에서 두 연출을 볼 수 있어요. 진행 기록은 이 브라우저에 저장돼요. [사용한 라이브러리와 글꼴](THIRD-PARTY-NOTICES.txt)
